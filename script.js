@@ -1,6 +1,6 @@
 <script>
     // 1. Create a variable to store the number
-    let count = 100;
+    let count = 3;
 
     function reduceStock() {
         // 2. Only reduce if the count is greater than 0
@@ -13,4 +13,5 @@
             alert("Out of stock!");
         }
     }
+
 </script>
